@@ -1,6 +1,6 @@
 # This is the Repository for the Module **Data Management and Archiving**
 
-In the Module you implement a data project from the synthetic hospital source data to a consolidated master data set. After that the data will be analysed using machine learning techniques. The focus is on the data management part. 
+In the Module you implement a data project from synthetic hospital source data to a consolidated master data set. After that the data will be analysed using machine learning techniques. The focus is on the data management part. 
 The following things will be created:
 
 * Data management plan
@@ -15,3 +15,5 @@ Here are the data projects of the students Groups:
 * https://github.com/Fuenfgeld/TeamDataScDatenmanagementUndArchivierung
 * https://github.com/Fuenfgeld/ATeamDatenmanagementUndArchivierung
 
+Here are more information about the Module:
+[Master BIDS study program](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html)
