@@ -1,1 +1,2 @@
-* [Kapitel 1](https://github.com/Fuenfgeld/DatamanagementAndArchiving/wiki/unterseite)
+* [Home](https://github.com/Fuenfgeld/DatamanagementAndArchiving/wiki)
+* [1 Lektion Grundlagen](https://github.com/Fuenfgeld/DatamanagementAndArchiving/wiki/Einf%C3%BChrung-in-Python,-SQL-und-Datentransformation)
